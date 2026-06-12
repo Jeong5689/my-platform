@@ -1,0 +1,338 @@
+/* ============================================================
+   📱 반응형 디자인 - 모바일 우선 설계
+   브레이크포인트:
+   - 모바일:  ~480px
+   - 태블릿:  481px ~ 768px
+   - 노트북:  769px ~ 1024px
+   - 데스크탑: 1025px ~
+   ============================================================ */
+
+
+/* ── STEP 1. 기본 모바일 리셋 ─────────────────────────────── */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px; /* 기준 폰트 (rem 계산 기준) */
+}
+
+img, video {
+  max-width: 100%; /* 이미지 넘침 방지 */
+  height: auto;
+}
+
+
+/* ── STEP 2. 태블릿 (769px ~ 1024px) ─────────────────────── */
+@media (max-width: 1024px) {
+
+  /* 네비게이션 */
+  .nav {
+    padding: 0 1.5em;
+  }
+  .nav-links {
+    gap: 1.2em;
+    font-size: 0.85em;
+  }
+
+  /* 히어로 */
+  .hero {
+    padding: 3em 2em;
+    flex-direction: column;
+    text-align: center;
+    min-height: auto;
+  }
+  .hero-title {
+    font-size: 2.2em;
+  }
+  .hero-right {
+    justify-content: center;
+    margin-top: 2em;
+  }
+  .hero-sub {
+    max-width: 100%;
+  }
+
+  /* 카드 그리드 → 3열 */
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* 통계 바 */
+  .stats-bar {
+    gap: 2em;
+  }
+
+  /* 꿀팁/재미 그리드 */
+  .tip-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .fun-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* AI 카드 */
+  .ai-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* 랭킹 */
+  .rank-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ── STEP 3. 모바일 큰 화면 (481px ~ 768px) ──────────────── */
+@media (max-width: 768px) {
+
+  /* 섹션 패딩 축소 */
+  .sec {
+    padding: 2em 1.2em;
+  }
+  .hero {
+    padding: 5em 1.2em 3em;
+  }
+
+  /* 히어로 타이틀 */
+  .hero-title {
+    font-size: 1.9em;
+    line-height: 1.3;
+  }
+  .hero-sub {
+    font-size: 0.9em;
+  }
+
+  /* 히어로 버튼 세로 배치 */
+  .hero-btns {
+    flex-direction: column;
+    align-items: center;
+  }
+  .hbtn1, .hbtn2 {
+    width: 100%;
+    max-width: 280px;
+    text-align: center;
+  }
+
+  /* 히어로 플로팅 카드 숨김 */
+  .hero-right {
+    display: none;
+  }
+
+  /* 통계 바 2×2 그리드로 */
+  .stats-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2em;
+    padding: 1.5em;
+  }
+
+  /* 카드 그리드 → 2열 */
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .card-grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* 토픽 그리드 → 2열 */
+  .topics-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.8em;
+  }
+
+  /* 꿀팁 그리드 → 2열 */
+  .tip-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* 재미 그리드 → 1열 */
+  .fun-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* AI 카드 → 2열 */
+  .ai-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* 커뮤니티 → 1열 */
+  .comm-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* 회원가입 CTA */
+  .join-sec {
+    padding: 3em 1.5em;
+  }
+  .join-title {
+    font-size: 1.5em;
+  }
+  .join-benefits {
+    gap: 1em;
+  }
+  .benefit {
+    font-size: 0.8em;
+  }
+  .join-btn {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  /* 푸터 → 2열 */
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5em;
+  }
+  .footer-brand {
+    grid-column: 1 / -1; /* 전체 너비 */
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 0.8em;
+    text-align: center;
+  }
+
+  /* 섹션 타이틀 크기 축소 */
+  .sec-title {
+    font-size: 1.15em;
+  }
+
+  /* 네비 링크/버튼 숨김 (햄버거 메뉴로 대체) */
+  .nav-links {
+    display: none;
+  }
+  .nav-right {
+    display: none;
+  }
+}
+
+
+/* ── STEP 4. 모바일 작은 화면 (~ 480px) ──────────────────── */
+@media (max-width: 480px) {
+
+  html {
+    font-size: 14px; /* 폰트 전체 축소 */
+  }
+
+  /* 히어로 */
+  .hero-title {
+    font-size: 1.7em;
+  }
+  .hero-badge {
+    font-size: 0.72em;
+  }
+
+  /* 카드 → 1열 */
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+  .card-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  /* 통계 바 → 1열 */
+  .stats-bar {
+    grid-template-columns: 1fr 1fr;
+  }
+  .stat-num {
+    font-size: 1.3em;
+  }
+
+  /* 토픽 → 2열 유지 */
+  .topics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* 꿀팁 → 1열 */
+  .tip-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* AI 카드 → 1열 */
+  .ai-cards {
+    grid-template-columns: 1fr;
+  }
+
+  /* 랭킹 */
+  .rank-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* 푸터 → 1열 */
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+  .footer-links {
+    flex-direction: column;
+    gap: 0.5em;
+    text-align: center;
+  }
+
+  /* 카드 이미지 높이 축소 */
+  .card-img {
+    height: 110px;
+    font-size: 2.5em;
+  }
+
+  /* 맨위로/다크모드 버튼 위치 조정 */
+  #scroll-top-btn {
+    bottom: 20px;
+    right: 20px;
+    width: 42px;
+    height: 42px;
+  }
+  #dark-toggle {
+    bottom: 75px;
+    right: 20px;
+    width: 42px;
+    height: 42px;
+  }
+}
+
+
+/* ── STEP 5. 터치 디바이스 최적화 ───────────────────────── */
+@media (hover: none) and (pointer: coarse) {
+
+  /* 호버 효과 제거 (터치에서 불필요) */
+  .card:hover,
+  .topic-card:hover,
+  .fun-card:hover,
+  .tip-card:hover {
+    transform: none;
+    box-shadow: inherit;
+  }
+
+  /* 터치 버튼 최소 크기 보장 (접근성) */
+  button,
+  .btn-login,
+  .btn-join,
+  .hbtn1,
+  .hbtn2,
+  .join-btn {
+    min-height: 44px;  /* Apple 권장 최소 터치 영역 */
+    min-width: 44px;
+  }
+
+  /* 링크 클릭 영역 확대 */
+  .nav-links span,
+  .footer-links span {
+    padding: 0.5em;
+  }
+}
+
+
+/* ── STEP 6. 가로 모드 (Landscape) ──────────────────────── */
+@media (max-width: 768px) and (orientation: landscape) {
+
+  .hero {
+    min-height: auto;
+    padding: 4em 2em 2em;
+  }
+  .hero-title {
+    font-size: 1.6em;
+  }
+  .stats-bar {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
