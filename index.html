@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DISCOVR - 매일 새로운 발견</title>
+
+  <!-- ✅ CSS 연결 -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ✅ Google Fonts (Noto Sans KR) -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ✅ 네비게이션 -->
+  <nav class="nav">
+    <div class="nav-logo">✦ DISCOVR</div>
+    <div class="nav-links">
+      <span>홈</span>
+      <span>트렌드</span>
+      <span>꿀팁</span>
+      <span>재미</span>
+      <span>커뮤니티</span>
+    </div>
+    <div class="nav-right">
+      <button class="btn-login">로그인</button>
+      <button class="btn-join">무료 가입</button>
+    </div>
+  </nav>
+
+  <!-- ✅ 히어로 섹션 -->
+  <section class="hero">
+    <div class="hero-orb1"></div>
+    <div class="hero-orb2"></div>
+    <div class="hero-orb3"></div>
+    <div class="hero-left">
+      <div class="hero-badge">
+        <span class="pulse"></span> 매일 새로운 발견이 있는 콘텐츠 놀이터
+      </div>
+      <h1 class="hero-title">
+        오늘 당신의 일상을<br>
+        <span class="hl2">더 흥미롭게</span>
+      </h1>
+      <p class="hero-sub">
+        생활 꿀팁부터 트렌드, 이슈, 유머, 감동 스토리까지<br>한 곳에서 만나보세요.
+      </p>
+      <div class="hero-btns">
+        <button class="hbtn1">🔥 지금 둘러보기</button>
+        <button class="hbtn2">⭐ 인기 콘텐츠 보기</button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <!-- 떠다니는 카드들 -->
+      <div class="hero-cards-col">
+        <div class="hcard">
+          <div class="hcard-icon">💡</div>
+          <div class="hcard-tag">생활 꿀팁</div>
+          <div class="hcard-title">전기세 절약하는 꿀팁 5가지</div>
+        </div>
+        <div class="hcard">
+          <div class="hcard-icon">🔥</div>
+          <div class="hcard-tag">트렌드</div>
+          <div class="hcard-title">2025 여름 패션 트렌드</div>
+        </div>
+      </div>
+      <div class="hero-cards-col offset">
+        <div class="hcard">
+          <div class="hcard-icon">😄</div>
+          <div class="hcard-tag">유머</div>
+          <div class="hcard-title">직장인 공감 밈 모음</div>
+        </div>
+        <div class="hcard">
+          <div class="hcard-icon">🍕</div>
+          <div class="hcard-tag">음식</div>
+          <div class="hcard-title">집에서 만드는 피자 레시피</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ 통계 바 -->
+  <div class="stats-bar">
+    <div class="stat-item">
+      <div class="stat-num">2.4M+</div>
+      <div class="stat-label">월간 방문자</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">15K+</div>
+      <div class="stat-label">콘텐츠</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">98%</div>
+      <div class="stat-label">만족도</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">500K+</div>
+      <div class="stat-label">커뮤니티 회원</div>
+    </div>
+  </div>
+
+  <!-- ✅ 인기 콘텐츠 섹션 -->
+  <section class="sec">
+    <div class="sec-header">
+      <h2 class="sec-title">지금 가장 많이 보는 이야기 <span class="dot">●</span></h2>
+      <span class="sec-more">전체 보기 →</span>
+    </div>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-img c1">💡</div>
+        <div class="card-body">
+          <span class="card-tag tag-life">생활</span>
+          <div class="card-title">전기세 30% 절약하는 진짜 꿀팁</div>
+          <div class="card-meta">
+            <span>👁 24.5K</span><span>❤️ 1.2K</span>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img c2">🔥</div>
+        <div class="card-body">
+          <span class="card-tag tag-trend">트렌드</span>
+          <div class="card-title">2025 여름 트렌드 완전정리</div>
+          <div class="card-meta">
+            <span>👁 18.2K</span><span>❤️ 987</span>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img c3">😂</div>
+        <div class="card-body">
+          <span class="card-tag tag-fun">재미</span>
+          <div class="card-title">직장인이라면 100% 공감하는 상황들</div>
+          <div class="card-meta">
+            <span>👁 32.1K</span><span>❤️ 2.4K</span>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img c4">🧠</div>
+        <div class="card-body">
+          <span class="card-tag tag-quiz">퀴즈</span>
+          <div class="card-title">나의 숨겨진 성격 유형 테스트</div>
+          <div class="card-meta">
+            <span>👁 41.7K</span><span>❤️ 3.1K</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ 회원가입 CTA 섹션 -->
+  <section class="join-sec">
+    <div class="join-orb1"></div>
+    <div class="join-orb2"></div>
+    <h2 class="join-title">
+      가입하고 <span class="hl">더 많은 콘텐츠</span>를 만나보세요
+    </h2>
+    <p class="join-sub">맞춤 추천부터 커뮤니티 참여까지, 무료로 경험하세요.</p>
+    <div class="join-benefits">
+      <div class="benefit"><span class="benefit-icon">✨</span> 맞춤 추천</div>
+      <div class="benefit"><span class="benefit-icon">🔖</span> 즐겨찾기</div>
+      <div class="benefit"><span class="benefit-icon">💬</span> 댓글 참여</div>
+      <div class="benefit"><span class="benefit-icon">🔔</span> 알림 서비스</div>
+      <div class="benefit"><span class="benefit-icon">🎁</span> 이벤트 참여</div>
+    </div>
+    <button class="join-btn">🚀 무료 회원가입</button>
+  </section>
+
+  <!-- ✅ 푸터 -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">✦ DISCOVR</div>
+        <p>매일 새로운 발견이 있는 콘텐츠 놀이터.<br>생활, 재미, 트렌드를 한 곳에서 만나보세요.</p>
+        <div class="footer-sns">
+          <div class="sns-btn sns1">f</div>
+          <div class="sns-btn sns2">𝕏</div>
+          <div class="sns-btn sns3">📷</div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>서비스</h4>
+        <ul>
+          <li>생활 꿀팁</li><li>트렌드</li>
+          <li>재미 & 유머</li><li>커뮤니티</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>회사</h4>
+        <ul>
+          <li>회사소개</li><li>광고문의</li>
+          <li>제휴문의</li><li>채용</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>고객지원</h4>
+        <ul>
+          <li>고객센터</li><li>이용약관</li>
+          <li>개인정보처리방침</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 DISCOVR. All rights reserved.</p>
+      <div class="footer-links">
+        <span>이용약관</span>
+        <span>개인정보처리방침</span>
+        <span>고객센터</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ✅ JavaScript 연결 -->
+  <script src="script.js"></script>
+</body>
+</html>
